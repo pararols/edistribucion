@@ -1,0 +1,2 @@
+# edistribucion
+netejar dades edistribucion
